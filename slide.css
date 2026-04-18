@@ -10,18 +10,6 @@
             --transition: all 0.4s var(--ease);
         }
 
-        body {
-            background-color: #F9F7F2;
-            color: var(--text-dark);
-            font-family: var(--font-sans);
-            line-height: 1.75;
-            font-weight: 400;
-            font-size: 16px;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            margin: 0;
-            padding: 0;
-        }
 
         .highlight-section {
             padding: 80px 0 60px;
