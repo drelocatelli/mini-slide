@@ -1,0 +1,104 @@
+
+        :root {
+            --gold-main: #D4AF37;
+            --gold-light: rgba(212, 175, 55, 0.2);
+            --text-dark: #2C2A29;
+            --text-light: #66635E;
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Montserrat', system-ui, sans-serif;
+            --ease: cubic-bezier(0.4, 0, 0.2, 1);
+            --transition: all 0.4s var(--ease);
+        }
+
+        body {
+            background-color: #F9F7F2;
+            color: var(--text-dark);
+            font-family: var(--font-sans);
+            line-height: 1.75;
+            font-weight: 400;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            margin: 0;
+            padding: 0;
+        }
+
+        .highlight-section {
+            padding: 80px 0 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 45px;
+            position: relative;
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            color: var(--gold-main);
+            font-size: 0.75rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .ornament::before,
+        .ornament::after {
+            content: '';
+            width: 40px;
+            height: 1px;
+            background: var(--gold-main);
+            opacity: 0.5;
+        }
+
+        .quote-slider {
+            position: relative;
+            min-height: 100px;
+            width: 100%;
+            max-width: 780px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .quote {
+            position: absolute;
+            font-family: var(--font-serif);
+            font-size: clamp(1.5rem, 3.5vw, 2.3rem);
+            font-style: italic;
+            color: var(--text-dark);
+            opacity: 0;
+            transform: translateY(18px) scale(0.98);
+            transition: all 1.2s var(--ease);
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        .quote.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .quote-dots {
+            display: flex;
+            gap: 10px;
+        }
+
+        .quote-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--gold-light);
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            padding: 0;
+        }
+
+        .quote-dot.active {
+            background: var(--gold-main);
+            transform: scale(1.3);
+        }
+    
